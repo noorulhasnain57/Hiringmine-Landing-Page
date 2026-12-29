@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>HiringMine — Find your next opportunity</title>
+
+  <link
+    href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/css/bootstrap.min.css"
+    rel="stylesheet"
+    integrity="sha384-yEPZ7jP9S0QKiUQ0m3jjsO4ProIW7wvR9gXkI7JOGa2XVsw53Yke2bsdkBbjmmiX"
+    crossorigin="anonymous">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <nav class="navbar navbar-expand-lg bg-white sticky-top border-bottom">
+    <div class="container py-2">
+      <a class="navbar-brand logo" href="#">Hiring<span>Mine</span></a>
+
+      <button class="navbar-toggler" type="button"
+              data-bs-toggle="collapse" data-bs-target="#mainNav"
+              aria-controls="mainNav" aria-expanded="false"
+              aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <div class="collapse navbar-collapse" id="mainNav">
+        <ul class="navbar-nav mx-auto gap-lg-3">
+          <li class="nav-item"><a class="nav-link" href="#jobs">Find Jobs</a></li>
+          <li class="nav-item"><a class="nav-link" href="#assistant">Career Tools</a></li>
+          <li class="nav-item"><a class="nav-link" href="#companies">For Employers</a></li>
+        </ul>
+
+        <div class="d-flex gap-2">
+          <a class="btn btn-outline-primary rounded-pill px-3" href="#login">Log in</a>
+          <a class="btn btn-primary rounded-pill px-3" href="#signup">Sign up</a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <main>
+    <section class="hero-section">
+      <div class="container py-5">
+        <div class="row align-items-center gy-5">
+          <div class="col-lg-7">
+            <span class="eyebrow">YOUR NEXT CHAPTER STARTS HERE</span>
+            <h1 class="hero-title mt-3">
+              Find work that<br>
+              <span>moves you forward.</span>
+            </h1>
+            <p class="hero-text mt-3">
+              Explore opportunities, show your skills, and take the next step
+              in your career.
+            </p>
+
+            <form id="jobSearchForm" class="search-box mt-4">
+              <label class="visually-hidden" for="jobSearch">Search jobs</label>
+              <input id="jobSearch" type="search"
+                     placeholder="Job title, skill, or company">
+              <button class="btn btn-primary rounded-pill px-4" type="submit">
+                Find Jobs
+              </button>
+            </form>
+
+            <div class="popular-searches mt-4">
+              <span class="me-2">Popular:</span>
+              <button class="skill-chip" type="button">Software</button>
+              <button class="skill-chip" type="button">Developer</button>
+              <button class="skill-chip" type="button">UI/UX</button>
+              <button class="skill-chip" type="button">Marketing</button>
+              <button class="skill-chip" type="button">Remote</button>
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-art">
+              <div class="art-orbit orbit-one"></div>
+              <div class="art-orbit orbit-two"></div>
+              <div class="art-card card-top">
+                <span class="art-icon">✦</span>
+                <div><strong>Find your fit</strong><small>Opportunities picked for you</small></div>
+              </div>
+              <div class="profile-card">
+                <div class="profile-avatar">HM</div>
+                <h2>Skills meet opportunity.</h2>
+                <p>Make your next move with confidence.</p>
+                <div class="progress-track"><span></span></div>
+                <small>Career profile ready</small>
+              </div>
+              <div class="art-card card-bottom">
+                <span class="online-dot"></span>
+                <div><strong>New roles</strong><small>Fresh opportunities added</small></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="jobs" class="container py-5">
+      <div class="section-heading d-flex flex-wrap justify-content-between align-items-end gap-3 mb-4">
+        <div>
+          <span class="eyebrow">FRESH OPPORTUNITIES</span>
+          <h2 class="section-title mt-2 mb-0">Latest job openings</h2>
+        </div>
+        <a class="text-link" href="#all-jobs">Explore all jobs <span>→</span></a>
+      </div>
+
+      <div class="row g-3" id="jobList">
+        <div class="col-md-6 col-lg-4 job-item" data-search="frontend developer react software karachi">
+          <article class="job-card">
+            <div class="d-flex justify-content-between align-items-start">
+              <div class="company-mark mark-purple">C</div>
+              <span class="job-type">Full-time</span>
+            </div>
+            <h3>Frontend Developer</h3>
+            <p class="company-name">Creative Labs · Karachi</p>
+            <div class="job-tags"><span>React</span><span>JavaScript</span><span>Hybrid</span></div>
+            <div class="job-footer">
+              <span>Posted recently</span>
+              <a href="#apply">View job →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 job-item" data-search="ui ux designer product design remote">
+          <article class="job-card">
+            <div class="d-flex justify-content-between align-items-start">
+              <div class="company-mark mark-orange">D</div>
+              <span class="job-type">Full-time</span>
+            </div>
+            <h3>UI/UX Designer</h3>
+            <p class="company-name">Design District · Remote</p>
+            <div class="job-tags"><span>Figma</span><span>UI/UX</span><span>Remote</span></div>
+            <div class="job-footer">
+              <span>Posted recently</span>
+              <a href="#apply">View job →</a>
+            </div>
+          </article>
+        </div>
+
+        <div class="col-md-6 col-lg-4 job-item" data-search="marketing specialist social media content lahore">
+          <article class="job-card">
+            <div class="d-flex justify-content-between align-items-start">
+              <div class="company-mark mark-green">G</div>
+              <span class="job-type">Contract</span>
+            </div>
+            <h3>Marketing Specialist</h3>
+            <p class="company-name">Growth House · Lahore</p>
+            <div class="job-tags"><span>Marketing</span><span>Content</span><span>Social</span></div>
+            <div class="job-footer">
+              <span>Posted recently</span>
+              <a href="#apply">View job →</a>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <p id="noJobs" class="no-results d-none">No matching demo jobs found. Try another search.</p>
+    </section>
+
+    <section id="assistant" class="container pb-5">
+      <div class="assistant-panel row align-items-center g-0">
+        <div class="col-lg-7 p-4 p-md-5">
+          <span class="eyebrow">CAREER SUPPORT, WHEN YOU NEED IT</span>
+          <h2 class="section-title mt-2">Meet your AI Career Assistant.</h2>
+          <p class="text-secondary mt-3">
+            Get help with job searches, resume ideas, and interview preparation.
+          </p>
+          <div class="assistant-prompts">
+            <span>Find remote jobs</span>
+            <span>Resume tips</span>
+            <span>Interview prep</span>
+          </div>
+          <form id="assistantForm" class="assistant-input mt-4">
+            <input id="assistantQuestion" type="text"
+                   placeholder="Ask a career question..." aria-label="Ask a career question">
+            <button class="btn btn-primary rounded-pill" type="submit" aria-label="Send question">→</button>
+          </form>
+          <p id="assistantReply" class="assistant-reply mb-0" aria-live="polite"></p>
+        </div>
+        <div class="col-lg-5 assistant-visual">
+          <div class="sparkle">✦</div>
+          <div class="chat-bubble">Hi! How can I help with your career today?</div>
+          <div class="assistant-badge">AI<br><small>CAREER ASSISTANT</small></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="companies" class="company-cta">
+      <div class="container py-5 text-center">
+        <span class="eyebrow">FOR EMPLOYERS</span>
+        <h2 class="section-title mt-2">Meet people who can move your team forward.</h2>
+        <p class="text-secondary">Share an opportunity and connect with potential candidates.</p>
+        <a class="btn btn-primary rounded-pill px-4 mt-2" href="#post-job">Post a job</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="container py-4 d-flex flex-wrap justify-content-between gap-3">
+    <a class="logo footer-logo" href="#">Hiring<span>Mine</span></a>
+    <p class="text-secondary mb-0">Built with care for people and possibilities.</p>
+    <span class="text-secondary">© 2026 HiringMine demo</span>
+  </footer>
+
+  <script
+    src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.9/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-89aa4glufciPv46aKltztWQEmk+Tu9W2RhzXr6VcnUUEub7F8+06RcL2RYLCOHUq"
+    crossorigin="anonymous">
+  </script>
+</body>
